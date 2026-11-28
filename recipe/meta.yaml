@@ -1,5 +1,5 @@
 {% set name = "mypy-boto3-cloudwatch" %}
-{% set version = "1.44.2" %}
+{% set version = "1.44.13" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 0756d58755bc7d5ab7fccbd48efd08fb7731b681bd30ee7a08e4e065d225d071
+  sha256: a63ba731ff981baf20646fb68a660e294b169e7cddcf8e5353c19864a5f6cf55
 
 build:
   noarch: python
